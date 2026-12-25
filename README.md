@@ -44,20 +44,20 @@ Browser extensions, apps and small tools I've made.
 <td width="760"><a href="https://github.com/TheTahsinShahriar/Open-in-Antigravity"><b>Open-in-Antigravity</b></a><br>Right-click a file or folder in Windows and open it in Antigravity IDE.</td>
 </tr>
 <tr>
-<td width="64" align="center"></td>
+<td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/BdMO_Past_Papers"><b>BdMO Past Papers</b></a><br>Questions of the Bangladesh Mathematical Olympiad from 2004 to 2024.</td>
 </tr>
 <tr>
-<td width="64" align="center"></td>
+<td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a><br>The newest CourseFlix apps for Android, Android TV and Windows.</td>
 </tr>
 <tr>
-<td width="64" align="center"></td>
+<td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/page-pulse"><b>page-pulse</b></a><br>Keeps a site's CDN cache warm.</td>
 </tr>
 <tr>
-<td width="64" align="center"></td>
-<td width="760"><a href="https://github.com/TheTahsinShahriar/trixia"><b>trixia</b></a> &nbsp;<a href="https://trixia-cafe.vercel.app">Website</a><br>Your place. Your people. Your games.</td>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/trixia/main/src/app/icon.svg" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/trixia"><b>trixia</b></a> &nbsp;<a href="https://trixia-cafe.vercel.app">Website</a><br>Free, open-source board games and puzzles.</td>
 </tr>
 </table>
 
