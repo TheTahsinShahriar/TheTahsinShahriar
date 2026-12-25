@@ -1,29 +1,66 @@
 <div align="center">
 
-<br/>
-
-<!-- Native Theme Switching Header -->
-<a href="https://github.com/TheTahsinShahriar">
-  <picture>
-    <!-- Dark Mode: Loads White Text -->
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <!-- Light Mode: Loads Black/Dark Text -->
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <!-- Fallback -->
-    <img alt="Tahsin Shahriar" src="./assets/header-light.svg">
-  </picture>
-</a>
-
-<!-- Native Theme Switching Header -->
-  <picture>
-    <!-- Dark Mode: Loads White Text -->
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=50&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=900&height=100&lines=Building+interesting+stuff.;Automating+the+boring+parts.;That+makes+life+easier.">
-    <!-- Light Mode: Loads Black/Dark Text -->
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=50&duration=3000&pause=1000&color=1A1A1A&center=true&vCenter=true&width=900&height=100&lines=Building+interesting+stuff.;Automating+the+boring+parts.;That+makes+life+easier.">
-    <!-- Fallback -->
-    <img alt="Tahsin Shahriar" src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=50&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=900&height=100&lines=Building+interesting+stuff.;Automating+the+boring+parts.;That+makes+life+easier.">
-  </picture>
-</a>
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Hi, I'm Tahsin Shahriar. Building interesting stuff. Automating the boring parts. That makes life easier.">
+</picture>
 
 </div>
+
+Browser extensions, apps and small tools I've made.
+
+<!-- projects:start (written by .github/workflows/update-projects.yml, so edits here are lost) -->
+
+## Browser extensions
+
+<table>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/YouTubeTVMode/main/icons/icon.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/YouTubeTVMode"><b>YouTubeTVMode</b></a> &nbsp;<a href="https://youtubetvmode.vercel.app">Website</a><br>YouTube's TV interface in your desktop browser.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/ExtSrc/main/ExtSrc.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/ExtSrc"><b>ExtSrc</b></a> &nbsp;<a href="https://extsrc.vercel.app">Website</a><br>Download the source code of any browser extension.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Ctrl_Shift_C/main/icon.svg" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Ctrl_Shift_C"><b>Ctrl Shift C</b></a><br>Copy the address of the current tab with one shortcut.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Open_as_PDF/main/icon.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Open_as_PDF"><b>Open as PDF</b></a><br>Open any image in Chrome's PDF viewer, in the same tab.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Retouch/main/icons/icon128.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Retouch"><b>Retouch</b></a><br>Hide, edit and restyle anything on any website.</td>
+</tr>
+</table>
+
+## Other projects
+
+<table>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Open-in-Antigravity/main/assets/logo.svg" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Open-in-Antigravity"><b>Open-in-Antigravity</b></a><br>Right-click a file or folder in Windows and open it in Antigravity IDE.</td>
+</tr>
+<tr>
+<td width="64" align="center"></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/BdMO_Past_Papers"><b>BdMO Past Papers</b></a><br>Questions of the Bangladesh Mathematical Olympiad from 2004 to 2024.</td>
+</tr>
+<tr>
+<td width="64" align="center"></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a><br>The newest CourseFlix apps for Android, Android TV and Windows.</td>
+</tr>
+<tr>
+<td width="64" align="center"></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/page-pulse"><b>page-pulse</b></a><br>Keeps a site's CDN cache warm.</td>
+</tr>
+<tr>
+<td width="64" align="center"></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/trixia"><b>trixia</b></a> &nbsp;<a href="https://trixia-cafe.vercel.app">Website</a><br>Your place. Your people. Your games.</td>
+</tr>
+</table>
+
+<sub>Updated 25 December 2026</sub>
+
+<!-- projects:end -->
