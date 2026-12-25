@@ -23,16 +23,20 @@ Browser extensions, apps and small tools I've made.
 <td width="760"><a href="https://github.com/TheTahsinShahriar/ExtSrc"><b>ExtSrc</b></a> &nbsp;<a href="https://extsrc.vercel.app">Website</a><br>Download the source code of any browser extension.</td>
 </tr>
 <tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Retouch/main/icons/icon128.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Retouch"><b>Retouch</b></a><br>Hide, edit and restyle anything on any website.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Alt-Zoom/main/icons/icon128.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Alt-Zoom"><b>Alt-Zoom</b></a><br>Zoom into part of a page with the mouse, like a pinch on a touchpad.</td>
+</tr>
+<tr>
 <td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Ctrl_Shift_C/main/icon.svg" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/Ctrl_Shift_C"><b>Ctrl Shift C</b></a><br>Copy the address of the current tab with one shortcut.</td>
 </tr>
 <tr>
 <td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Open_as_PDF/main/icon.png" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/Open_as_PDF"><b>Open as PDF</b></a><br>Open any image in Chrome's PDF viewer, in the same tab.</td>
-</tr>
-<tr>
-<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Retouch/main/icons/icon128.png" width="40" height="40" alt=""></td>
-<td width="760"><a href="https://github.com/TheTahsinShahriar/Retouch"><b>Retouch</b></a><br>Hide, edit and restyle anything on any website.</td>
 </tr>
 </table>
 
