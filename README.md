@@ -53,7 +53,7 @@ Browser extensions, apps and small tools I've made.
 </tr>
 <tr>
 <td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
-<td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a><br>The newest CourseFlix apps for Android, Android TV and Windows.</td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a> &nbsp;<a href="https://courseflix.tgclasses.com">Website</a><br>The newest CourseFlix apps for Android, Android TV, Windows, MacOS &amp; Linux.</td>
 </tr>
 <tr>
 <td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
@@ -65,6 +65,6 @@ Browser extensions, apps and small tools I've made.
 </tr>
 </table>
 
-<sub>Updated 25 December 2026</sub>
+<sub>Updated 28 December 2026</sub>
 
 <!-- projects:end -->
