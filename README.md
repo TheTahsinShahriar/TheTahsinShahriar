@@ -53,11 +53,15 @@ Browser extensions, apps and small tools I've made.
 </tr>
 <tr>
 <td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
-<td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a> &nbsp;<a href="https://courseflix.tgclasses.com">Website</a><br>The newest CourseFlix apps for Android, Android TV, Windows, MacOS &amp; Linux.</td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/CourseFlix-Releases"><b>CourseFlix-Releases</b></a> &nbsp;<a href="https://courseflix.tgclasses.com/downloads">Website</a><br>The newest CourseFlix apps for Android, Android TV, Windows, MacOS &amp; Linux.</td>
 </tr>
 <tr>
 <td width="64" align="center"><img src="assets/project.svg" width="40" height="40" alt=""></td>
 <td width="760"><a href="https://github.com/TheTahsinShahriar/page-pulse"><b>page-pulse</b></a><br>Keeps a site's CDN cache warm.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/Teleplex/main/app/src/main/assets/icon-512.png" width="40" height="40" alt=""></td>
+<td width="760"><a href="https://github.com/TheTahsinShahriar/Teleplex"><b>Teleplex</b></a><br>Telegram for Android TV, with a streaming home for the movies and series in your chats.</td>
 </tr>
 <tr>
 <td width="64" align="center"><img src="https://raw.githubusercontent.com/TheTahsinShahriar/trixia/main/src/app/icon.svg" width="40" height="40" alt=""></td>
@@ -65,6 +69,6 @@ Browser extensions, apps and small tools I've made.
 </tr>
 </table>
 
-<sub>Updated 28 December 2026</sub>
+<sub>Updated 31 December 2026</sub>
 
 <!-- projects:end -->
